@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-19T16:40:12.241Z",
+  "ultima_actualizacion": "2026-12-20T04:02:25.957Z",
   "productos": [
     {
       "nombre": "Tapabocas Color Negro Empaque Individual Begut",
@@ -46,34 +46,12 @@
       "en_grupo": true
     },
     {
-      "nombre": "Proteina Bipro Classic Polvo",
-      "marca": "ELITENUT SAS",
-      "precio": 6250,
-      "tienda": "Colsubsidio",
-      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/216608/7707394716526.jpg?v=639269899009930000",
-      "url": "https://www.drogueriascolsubsidio.com/proteina-bipro-classic-polvo-7707394716526/p",
-      "es_mas_barato": false,
-      "grupo_id": "G000",
-      "en_grupo": true
-    },
-    {
       "nombre": "Electrolit Solución Oral Maracuya",
       "marca": "PISA FARMACEUTICA",
       "precio": 8650,
       "tienda": "Colsubsidio",
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/217913/7501125184864.jpg?v=639307833617200000",
       "url": "https://www.drogueriascolsubsidio.com/electrolit-solucion-oral-maracuya-7501125184864/p",
-      "es_mas_barato": false,
-      "grupo_id": "G000",
-      "en_grupo": true
-    },
-    {
-      "nombre": "Electrolit Mora Azul Solución Suero Rehidratante",
-      "marca": "PISA FARMACEUTICA",
-      "precio": 8650,
-      "tienda": "Colsubsidio",
-      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/215460/7501125184277.jpg?v=639263918288070000",
-      "url": "https://www.drogueriascolsubsidio.com/electrolit-mora-azul-solucion-suero-rehidratante-7501125184277/p",
       "es_mas_barato": false,
       "grupo_id": "G000",
       "en_grupo": true
@@ -200,17 +178,6 @@
       "en_grupo": true
     },
     {
-      "nombre": "Bálsamo Calmante La Roche Posay Cicaplast Baume B5+ Restauradora Tubo x 40 ml",
-      "marca": "LOREAL",
-      "precio": 58250,
-      "tienda": "Colsubsidio",
-      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/214234/3337875816809.jpg?v=639252771661370000",
-      "url": "https://www.drogueriascolsubsidio.com/cicaplast-baume-b5-3337875816809/p",
-      "es_mas_barato": false,
-      "grupo_id": "G000",
-      "en_grupo": true
-    },
-    {
       "nombre": "CeraVe Gel Crema Hidratante Oil Control x 52Ml",
       "marca": "Cerave",
       "precio": 59962,
@@ -266,6 +233,17 @@
       "en_grupo": true
     },
     {
+      "nombre": "Cerave Loción Hidratante Refill x 473 Ml",
+      "marca": "Cerave",
+      "precio": 67462,
+      "tienda": "Bella Piel",
+      "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/172089/6848-1-CERAVE-REFILL-LOCION-HIDRATANTE-BELLA-PIEL.jpg?v=638937187938930000",
+      "url": "https://www.bellapiel.com.co/cerave-locion-hidratante-refill-x-473-ml-6848/p",
+      "es_mas_barato": false,
+      "grupo_id": "G000",
+      "en_grupo": true
+    },
+    {
       "nombre": "Gel Limpiador Espumoso - CeraVe",
       "marca": "CeraVe",
       "precio": 83175,
@@ -294,17 +272,6 @@
       "tienda": "Bella Piel",
       "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/177047/6161-1-CETAPHIL-LIMPIADOR-PIEL-GRASA-BELLA-PIEL.jpg?v=639214474635270000",
       "url": "https://www.bellapiel.com.co/gel-limpiadora-piel-grasa-6161/p",
-      "es_mas_barato": false,
-      "grupo_id": "G000",
-      "en_grupo": true
-    },
-    {
-      "nombre": "Dercos Shampoo Anticaspa 200 Ml",
-      "marca": "Vichy",
-      "precio": 89520,
-      "tienda": "Bella Piel",
-      "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/173751/5754.jpg?v=639142121850300000",
-      "url": "https://www.bellapiel.com.co/vichy-dercos-technique-ds-shampoo-anticaspa-normal-a-grasa-200ml-5754/p",
       "es_mas_barato": false,
       "grupo_id": "G000",
       "en_grupo": true
@@ -398,17 +365,6 @@
       "en_grupo": true
     },
     {
-      "nombre": "Mela B3 Limpiador - La Roche Posay",
-      "marca": "La Roche Posay",
-      "precio": 104175,
-      "tienda": "Medipiel",
-      "imagen": "https://medipielsa.vteximg.com.br/arquivos/ids/194020/Mela-B3-Limpiador---La-Roche-Posay-2.jpg?v=638592684240530000",
-      "url": "https://www.medipiel.com.co/mela-b3-limpiador-la-roche-posay/p",
-      "es_mas_barato": false,
-      "grupo_id": "G000",
-      "en_grupo": true
-    },
-    {
       "nombre": "La Roche-Posay Lipikar Baume AP+M x 400 Ml",
       "marca": "La Roche Posay",
       "precio": 104930,
@@ -497,6 +453,17 @@
       "en_grupo": true
     },
     {
+      "nombre": "Gel limpiador Effaclar + M - La Roche Posay",
+      "marca": "La Roche Posay",
+      "precio": 130130,
+      "tienda": "Medipiel",
+      "imagen": "https://medipielsa.vteximg.com.br/arquivos/ids/235631/gel-limpiador-facial-piel-grasa-effaclar-la-roche-posay-400-ml.jpg.jpg?v=638755942151170000",
+      "url": "https://www.medipiel.com.co/gel-limpiador-facial-piel-grasa-effaclar-la-roche-posay/p",
+      "es_mas_barato": false,
+      "grupo_id": "G000",
+      "en_grupo": true
+    },
+    {
       "nombre": "Gel Limpiador Effaclar La Roche-Posay 400 ml",
       "marca": "La Roche Posay",
       "precio": 130165,
@@ -552,6 +519,17 @@
       "en_grupo": true
     },
     {
+      "nombre": "La Roche Posay Effaclar A-Z Gel Crema Anti-Imperfecciones x 40 Ml",
+      "marca": "La Roche Posay",
+      "precio": 158165,
+      "tienda": "Bella Piel",
+      "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/171813/6842-1-LA-ROCHE-POSAY-CREMA-ANTI-IMPERFECCIONES-BELLA-PIEL.jpg?v=638926073615030000",
+      "url": "https://www.bellapiel.com.co/la-roche-posay-effaclar-a-z-gel-crema-anti-imperfecciones-x-40-ml-6842/p",
+      "es_mas_barato": false,
+      "grupo_id": "G000",
+      "en_grupo": true
+    },
+    {
       "nombre": "Rilastil Sebocare Gel Limpiador 400 ml",
       "marca": "Rilastil",
       "precio": 160880,
@@ -591,17 +569,6 @@
       "tienda": "Medipiel",
       "imagen": "https://medipielsa.vteximg.com.br/arquivos/ids/244218/mela-b3-serum-antimanchas-la-roche-posay-1.jpg?v=638760951571200000",
       "url": "https://www.medipiel.com.co/mela-b3-serum-antimanchas-la-roche-posay/p",
-      "es_mas_barato": false,
-      "grupo_id": "G000",
-      "en_grupo": true
-    },
-    {
-      "nombre": "La Roche-Posay Mela B3 Serum Antimanchas  30 Ml",
-      "marca": "La Roche Posay",
-      "precio": 218360,
-      "tienda": "Bella Piel",
-      "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/173820/6417.jpg?v=639141157928500000",
-      "url": "https://www.bellapiel.com.co/serum-antimanchas-mela-b3-spf30-con-niacinamida-40-ml-6417/p",
       "es_mas_barato": false,
       "grupo_id": "G000",
       "en_grupo": true
@@ -794,17 +761,6 @@
       "en_grupo": true
     },
     {
-      "nombre": "Epiduo Gel Crema Peróxido de Benzoilo 30 Gr",
-      "marca": "Medicamentos",
-      "precio": 148860,
-      "tienda": "Bella Piel",
-      "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/178030/1866-1-GALDERMA-EPIDUO-GEL-CREMA-30GR-BELLA-PIEL.jpg?v=639259535860400000",
-      "url": "https://www.bellapiel.com.co/epiduo-gel-1866/p",
-      "es_mas_barato": false,
-      "grupo_id": "G011",
-      "en_grupo": false
-    },
-    {
       "nombre": "Bioclin  Desodorante Stress Resist 72 Horas Roll On x 50 Ml",
       "marca": "Bioclin",
       "precio": 71600,
@@ -812,7 +768,7 @@
       "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/175913/8148-1-BIOCLIN-DESODORANTE-48-HORAS-SUDORACION-INTENSA-BELLA-PIEL.jpg?v=639166365435030000",
       "url": "https://www.bellapiel.com.co/bioclin-desodorante--roll-on-stress-resist-72-hrs-50-ml-8148/p",
       "es_mas_barato": false,
-      "grupo_id": "G012",
+      "grupo_id": "G011",
       "en_grupo": false
     },
     {
@@ -822,6 +778,17 @@
       "tienda": "Bella Piel",
       "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/174357/6980-1-SYNDERM-PLUS-LIMPIEZA-FACIAL-BELLA-PIEL.png?v=639099629371830000",
       "url": "https://www.bellapiel.com.co/pharmaderm-synderm-plus-limpieza-facial-300-ml-6980/p",
+      "es_mas_barato": false,
+      "grupo_id": "G012",
+      "en_grupo": false
+    },
+    {
+      "nombre": "ISDIN Reparador Labial Stick Rosa 4 g",
+      "marca": "Isdin",
+      "precio": 38200,
+      "tienda": "Bella Piel",
+      "imagen": "https://bellapiel.vteximg.com.br/arquivos/ids/171529/6810-1-ISDIN-LABIAL-ROSA-BELLA-PIEL.jpg?v=639257055274670000",
+      "url": "https://www.bellapiel.com.co/isdin-reparador-labial-stick-rosa-x-4-gr-6810/p",
       "es_mas_barato": false,
       "grupo_id": "G013",
       "en_grupo": false
@@ -904,6 +871,50 @@
       "en_grupo": true
     },
     {
+      "nombre": "Manteca De Cacao Barra Sabor Vainilla Athos",
+      "marca": "LABORATORIOS ATHOS SAS",
+      "precio": 3100,
+      "tienda": "Colsubsidio",
+      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/217502/7705471700161.jpg?v=639294948043970000",
+      "url": "https://www.drogueriascolsubsidio.com/manteca-de-cacao-barra-sabor-vainilla-athos-7705471700161/p",
+      "es_mas_barato": true,
+      "grupo_id": "G015",
+      "en_grupo": true
+    },
+    {
+      "nombre": "Manteca De Cacao Barra Sabor Uva Athos",
+      "marca": "LABORATORIOS ATHOS SAS",
+      "precio": 3100,
+      "tienda": "Colsubsidio",
+      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/217498/7705471700154.jpg?v=639294947753000000",
+      "url": "https://www.drogueriascolsubsidio.com/manteca-de-cacao-barra-sabor-uva-athos-7705471700154/p",
+      "es_mas_barato": true,
+      "grupo_id": "G015",
+      "en_grupo": true
+    },
+    {
+      "nombre": "Manteca De Cacao Barra Sabor Tradicional  Athos",
+      "marca": "LABORATORIOS ATHOS SAS",
+      "precio": 3100,
+      "tienda": "Colsubsidio",
+      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/217494/7705471700048.jpg?v=639294947441430000",
+      "url": "https://www.drogueriascolsubsidio.com/manteca-de-cacao-barra-sabor-tradicional--athos-7705471700048/p",
+      "es_mas_barato": true,
+      "grupo_id": "G015",
+      "en_grupo": true
+    },
+    {
+      "nombre": "Manteca De Cacao Barra Sabor Coco Athos",
+      "marca": "LABORATORIOS ATHOS SAS",
+      "precio": 3100,
+      "tienda": "Colsubsidio",
+      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/217490/7705471206526.jpg?v=639294947179330000",
+      "url": "https://www.drogueriascolsubsidio.com/manteca-de-cacao-barra-sabor-coco-athos-7705471206526/p",
+      "es_mas_barato": true,
+      "grupo_id": "G015",
+      "en_grupo": true
+    },
+    {
       "nombre": "Acetaminofen 500 Mg Tableta Genfar",
       "marca": "GENFAR",
       "precio": 2160,
@@ -911,7 +922,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/161219/7702605100019.jpg?v=637115844571530000",
       "url": "https://www.drogueriascolsubsidio.com/acetaminofen-500-mg-tableta-genfar-7702605100019/p",
       "es_mas_barato": true,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -922,7 +933,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/214714/7703763750115.jpg?v=639253522859000000",
       "url": "https://www.drogueriascolsubsidio.com/vitamina-c-tableta-masticable-naranja-7703763750115/p",
       "es_mas_barato": false,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -933,7 +944,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/212307/7707397791490_1.jpg?v=639198937850500000",
       "url": "https://www.drogueriascolsubsidio.com/dolex-avanzado-500-mg-tableta-recubierta-7707397791490/p",
       "es_mas_barato": false,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -944,7 +955,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/183767/7705959885823.jpg?v=638015299675230000",
       "url": "https://www.drogueriascolsubsidio.com/atorvastatina-10-mg-tableta-recubierta-genfar-7705959885823/p",
       "es_mas_barato": false,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -955,7 +966,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/190103/7707288826706.jpg?v=638274933061870000",
       "url": "https://www.drogueriascolsubsidio.com/fibrilok-500mg-tableta-recubierta-7707288826706/p",
       "es_mas_barato": false,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -966,7 +977,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/206939/7707336720598_2-.jpg?v=638882056493800000",
       "url": "https://www.drogueriascolsubsidio.com/engystol-tableta-7707336720598/p",
       "es_mas_barato": false,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -977,7 +988,7 @@
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/204391/ACETAMINOFENHIDROCO 3255MG TAB CJX30_EAN 7705959890032.jpg.jpg?v=638791164209300000",
       "url": "https://www.drogueriascolsubsidio.com/acetaminofenhidrocodona-325mg5mg-tableta-genfar-7705959890032/p",
       "es_mas_barato": false,
-      "grupo_id": "G015",
+      "grupo_id": "G016",
       "en_grupo": true
     },
     {
@@ -987,17 +998,6 @@
       "tienda": "Colsubsidio",
       "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/217973/7707214806680.jpg?v=639310627831100000",
       "url": "https://www.drogueriascolsubsidio.com/serenos-lha-comprimido-7707214806680/p",
-      "es_mas_barato": false,
-      "grupo_id": "G016",
-      "en_grupo": false
-    },
-    {
-      "nombre": "Pax Caliente Noche Granulado",
-      "marca": "EUROFARMA",
-      "precio": 2754,
-      "tienda": "Colsubsidio",
-      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/202852/7706263200630.jpg.jpg?v=638748028260800000",
-      "url": "https://www.drogueriascolsubsidio.com/pax-caliente-noche-granulado-7706127006378/p",
       "es_mas_barato": false,
       "grupo_id": "G017",
       "en_grupo": false
@@ -1014,12 +1014,12 @@
       "en_grupo": false
     },
     {
-      "nombre": "Ensure Advance Vainilla",
-      "marca": "ABBOTT",
-      "precio": 14200,
+      "nombre": "Equipo Venoclisis Microgoteo Protex",
+      "marca": "PROTEX",
+      "precio": 1500,
       "tienda": "Colsubsidio",
-      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/218077/8710428018670.jpg?v=639313034106530000",
-      "url": "https://www.drogueriascolsubsidio.com/ensure-advance-vainilla-8710428018670/p",
+      "imagen": "https://colsubsidio.vteximg.com.br/arquivos/ids/193284/7707710160071.jpg?v=638331573443370000",
+      "url": "https://www.drogueriascolsubsidio.com/equipo-venoclisis-microgoteo-protex-7707710160071/p",
       "es_mas_barato": false,
       "grupo_id": "G019",
       "en_grupo": false
